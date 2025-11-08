@@ -1,0 +1,9 @@
+Run at: 2025-11-08T17:18:22.801167 UTC
+Assignment before: greedy
+Assignment after: simulated_dqn_like
+Vehicles: 12, Customers: 70, Capacity: 4
+Total KM before: 216.89 km
+Total KM after:  244.60 km
+Total CO2 before (kg): 26.03
+Total CO2 after  (kg): 29.35
+Files: routes_before.geojson, routes_after.geojson, chandigarh_map_before_after_final.html
